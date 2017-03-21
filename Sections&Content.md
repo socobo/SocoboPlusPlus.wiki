@@ -1,0 +1,1 @@
+This page collects different sections of Socobo and the content which goes into these sections.
