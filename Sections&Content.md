@@ -2,7 +2,23 @@ This page collects different sections of Socobo and the content which goes into 
 
 ## Registration / Login screen
 
+Full screen background with centred login / registration form
+
+* title
+* login = default; link to registration
+* social media login (google, facebook ...) (optional)
+* terms of service checkbox for registration
+* password strength check (optional)
+* link to impressum; about; contact (maybe some kind of footer)
+
 ## Landing Page (Dashboard)
+
+(all ideas)
+* top recipes (own ratings)
+* matching?
+* suggestions for recipes from the public space
+* recipe of the day; recipes by theme (x-mas)
+* trending section
 
 ## Profile section
 
