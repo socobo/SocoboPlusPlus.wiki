@@ -3,9 +3,9 @@
 ## General Design Decisions
 
 - CSS Framework: https://material.angular.io/components/form-field/overview
-
 - Mobile first
 - Material Design
+- [Go to Mockups](https://drive.google.com/file/d/1XpZqpo7KFJ2fB59LnffKiUBl_w-68407/view?usp=sharing)
 
 ## MVP Content
 
